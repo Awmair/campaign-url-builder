@@ -1,0 +1,21 @@
+status,location_rule,utm_source,utm_medium,utm_campaign,gclid,plan,received_query
+301,path only,0,0,0,0,0,
+301,destination query only,0,0,0,0,1,?plan=pro
+301,original query only,1,1,1,1,0,?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+301,second question mark,0,1,1,1,0,?plan=pro?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+301,merged parameters,1,1,1,1,1,?plan=pro&utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+302,path only,0,0,0,0,0,
+302,destination query only,0,0,0,0,1,?plan=pro
+302,original query only,1,1,1,1,0,?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+302,second question mark,0,1,1,1,0,?plan=pro?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+302,merged parameters,1,1,1,1,1,?plan=pro&utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+307,path only,0,0,0,0,0,
+307,destination query only,0,0,0,0,1,?plan=pro
+307,original query only,1,1,1,1,0,?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+307,second question mark,0,1,1,1,0,?plan=pro?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+307,merged parameters,1,1,1,1,1,?plan=pro&utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+308,path only,0,0,0,0,0,
+308,destination query only,0,0,0,0,1,?plan=pro
+308,original query only,1,1,1,1,0,?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+308,second question mark,0,1,1,1,0,?plan=pro?utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42
+308,merged parameters,1,1,1,1,1,?plan=pro&utm_source=weekly&utm_medium=email&utm_campaign=may&gclid=Test%2B42

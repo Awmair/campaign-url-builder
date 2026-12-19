@@ -10,8 +10,12 @@ Download the files together and open [index.html](index.html) in a browser. Calc
 
 The sample keeps ref=nav and #pricing while removing gclid=abc123 and the previous source. Use this to make new links. Keep the click ID when processing a visitor’s inbound link.
 
+## What happens after a click?
+
+A redirect can lose the first UTM field while the other tags still arrive. [Run the 20-request redirect experiment](experiments/) to compare five ways of building a destination URL across four HTTP status codes. The script and raw results are included.
+
 ## Development
 
 Edit the modules in src and run **node build.mjs** with Node 22 or newer. No package installation is required. The generated pages include their JavaScript so they also work from disk.
 
-Created by [Umair Q.](https://umairqudoos.com/about/).
+Created by [Umair Qudoos](https://umairqudoos.com/about/).
